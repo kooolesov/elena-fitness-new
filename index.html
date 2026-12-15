@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ru"><head><meta charset="utf-8"/><meta content="default-src 'none'; script-src 'sha256-NpdUKjP6vlKFDs4RiUmn2y9RavSeNgPU1++kQInySj0=' 'sha256-n+m4veZhDhCnue5OYDCewlUfjCNIp9ZffmYwB7FkG5I='; style-src 'sha256-UPZfaVuc8DaDSCfyDS32Wz9CEI+Q1913LyMtN3sjQ9s='; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'" http-equiv="Content-Security-Policy"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="no-referrer" name="referrer"/><meta content="#111111" name="theme-color"/><meta content="Я фитнес-тренер. Занимаемся в зале и дома. Индивидуальное сопровождение и групповой проект на 21 день." name="description"/><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23081327'/%3E%3Cpath fill='%23f7f6fb' d='M9 6h15l-1 4H13l-1 4h9l-1 4h-9l-1 4h10l-1 4H4z'/%3E%3Ccircle cx='25' cy='24' r='2.5' fill='%23ff429e'/%3E%3C/svg%3E"/><title>Elena. fitness — фитнес-тренер онлайн</title><style>/* Elena fitness — цветовая система */
+<html lang="ru"><head><meta charset="utf-8"/><meta content="default-src 'none'; script-src 'sha256-NpdUKjP6vlKFDs4RiUmn2y9RavSeNgPU1++kQInySj0=' 'sha256-n+m4veZhDhCnue5OYDCewlUfjCNIp9ZffmYwB7FkG5I='; style-src 'sha256-QRWxLag8g6jcpOauchYAf/jUuYs5Agik0qKk/DwLYak='; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'" http-equiv="Content-Security-Policy"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="no-referrer" name="referrer"/><meta content="#111111" name="theme-color"/><meta content="Я фитнес-тренер. Занимаемся в зале и дома. Индивидуальное сопровождение и групповой проект на 21 день." name="description"/><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23081327'/%3E%3Cpath fill='%23f7f6fb' d='M9 6h15l-1 4H13l-1 4h9l-1 4h-9l-1 4h10l-1 4H4z'/%3E%3Ccircle cx='25' cy='24' r='2.5' fill='%23ff429e'/%3E%3C/svg%3E"/><title>Elena. fitness — фитнес-тренер онлайн</title><style>/* Elena fitness — цветовая система */
 :root {
   --bg: #081327;
   --panel: #102441;
@@ -280,7 +280,7 @@ html:not(.js) .rail-controls { display: none; }
 .nav-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 /* Истории и форматы */
-.stories,.formats,.faq,.footer-inner{width:min(1032px,100%);margin-inline:auto;padding-inline:24px}
+.stories,.reviews,.formats,.start-steps,.faq,.help-choose,.footer-inner{width:min(1032px,100%);margin-inline:auto;padding-inline:24px}
 .stories,.formats,.faq{padding-top:clamp(54px,6.2vw,90px)}
 .stories h2,.formats h2,.faq h2{text-align:center;text-wrap:balance;margin:0 auto clamp(24px,3vw,40px)}
 .story-grid,.client-gallery,.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
@@ -303,14 +303,14 @@ html:not(.js) .rail-controls { display: none; }
 .offer li strong{font-weight:600;color:var(--ink)}
 .offer li::before{content:'';position:absolute;left:2px;top:.38em;width:10px;height:5px;border:solid var(--pink);border-width:0 0 2px 2px;transform:rotate(-45deg)}
 .offer .price{margin-top:auto;font-size:clamp(34px,3.3vw,44px);line-height:1.08;letter-spacing:-.055em}
-.offer .pill,.faq .pill{min-height:52px;font-size:16px}
+.offer .pill{min-height:52px;font-size:16px}
 @supports(grid-template-rows:subgrid){
  @media(min-width:761px){
   .offer{display:grid;grid-template-rows:subgrid;grid-row:span 6}
  }
 }
 /* Вопросы */
-.faq{max-width:840px;padding-bottom:clamp(52px,6vw,84px)}
+.faq{max-width:840px;padding-bottom:clamp(36px,4vw,56px)}
 .faq-list{border-top:1px solid var(--line)}
 .faq details{border-bottom:1px solid var(--line)}
 .faq summary{display:flex;align-items:center;justify-content:space-between;gap:20px;list-style:none;cursor:pointer;padding:18px 0;font-size:clamp(18px,1.7vw,23px);line-height:1.25;letter-spacing:-.035em}
@@ -318,7 +318,6 @@ html:not(.js) .rail-controls { display: none; }
 .faq summary::after{content:'';flex:0 0 18px;height:18px;background:linear-gradient(var(--pink),var(--pink)) center/100% 2px no-repeat,linear-gradient(var(--pink),var(--pink)) center/2px 100% no-repeat}
 .faq details[open] summary::after{background-size:100% 2px,0 0}
 .faq p{max-width:670px;line-height:1.5;padding:0 24px 20px 0}
-.faq .pill{display:flex;width:min(100%,390px);margin:32px auto 0}
 /* Подвал */
 .footer{border-top:1px solid var(--line);background:#071021;color:var(--ink-bright);font-size:14px}
 .footer-inner{padding-block:12px calc(86px + env(safe-area-inset-bottom))}
@@ -346,7 +345,7 @@ html:not(.js) .rail-controls { display: none; }
  .footer-top{gap:4px 12px}
 }
 @media(max-width:760px){
- .stories,.formats,.faq,.footer-inner{padding-inline:16px}
+ .stories,.reviews,.formats,.start-steps,.faq,.help-choose,.footer-inner{padding-inline:16px}
  .stories h2,.formats h2,.faq h2{font-size:clamp(30px,8.5vw,44px)}
  .story-grid,.offers,.client-gallery{grid-template-columns:1fr;gap:14px}
  .story,.offer{padding:22px}
@@ -375,6 +374,53 @@ html:not(.js) .rail-controls { display: none; }
  .socials{gap:22px}
 
  .footer-top svg{display:none}
+}
+
+/* Сообщения клиенток */
+.reviews{padding-top:clamp(28px,3vw,42px)}
+.reviews h2{font-size:clamp(26px,2.4vw,34px);line-height:1.12;margin:0 0 18px}
+.messages{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(20px,3.8vw,54px);align-items:start}
+.messages blockquote{
+ margin:0;padding-top:14px;border-top:1px solid var(--line);
+ color:var(--ink-soft);font-size:clamp(16px,1.3vw,18px);line-height:1.43;text-wrap:pretty
+}
+.messages strong{font-weight:500;color:#ff70b6}
+.reviews+.formats{padding-top:clamp(44px,5vw,68px)}
+/* Начало занятий */
+.start-steps{padding-top:clamp(46px,5vw,72px)}
+.start-steps h2{text-align:center;text-wrap:balance}
+.start-steps ol{list-style:none;padding:0;margin:clamp(24px,3vw,38px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.start-steps li{position:relative}
+.step-number{display:flex;align-items:center;gap:16px;margin-bottom:12px;font-size:23px;line-height:1.2;color:var(--pink);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.step-number::after{content:'';flex:1;height:1px;background:linear-gradient(to right,#ff429e99,#ff429e22)}
+.start-steps h3{font-size:clamp(21px,1.9vw,27px);line-height:1.1;letter-spacing:-.04em}
+.start-steps p{margin-top:10px;font-size:16px;color:#c0cce0;line-height:1.45;text-wrap:pretty}
+.start-steps .pill,.help-choose .pill{display:flex;min-height:52px;font-size:16px}
+.start-steps .pill{margin:28px auto 0;width:min(100%,360px)}
+.start-steps+.faq{padding-top:clamp(48px,5vw,72px)}
+.help-choose{padding-bottom:clamp(46px,5.5vw,76px)}
+.help-panel{isolation:isolate;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:space-between;gap:28px;padding:clamp(26px,3.3vw,46px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(112deg,#142c50 0%,#142642 54%,#332343 100%)}
+.help-panel::before,.help-panel::after{content:'';position:absolute;z-index:-1;right:-18px;top:50%;width:380px;aspect-ratio:1;border:1px solid #ff69b342;border-radius:50%;transform:translateY(-50%)}
+.help-panel::after{right:32px;width:280px;border-color:#ffc9ee30}
+.help-choose p{max-width:60ch;margin:0;color:var(--ink-bright);font-size:clamp(16px,1.4vw,18px);line-height:1.45;text-wrap:balance}
+.help-choose .pill{flex:none;padding-inline:28px}
+@media(max-width:760px){
+ .messages{grid-template-columns:1fr;gap:13px}
+ .messages blockquote{font-size:15px;line-height:1.38;padding-top:12px}
+ .reviews h2{font-size:clamp(24px,6.6vw,32px);margin-bottom:13px}
+ .start-steps h2{font-size:clamp(30px,8.5vw,44px)}
+ .start-steps ol{grid-template-columns:1fr;gap:20px}
+ .start-steps li{padding-left:48px}
+ .step-number{position:absolute;top:0;left:0;margin:0;font-size:21px}
+ .step-number::after{display:none}
+ .start-steps li:not(:last-child)::after{content:'';position:absolute;top:32px;left:11px;bottom:-12px;width:1px;background:linear-gradient(#ff429e99,#ff429e22)}
+ .start-steps p{font-size:15px;margin-top:6px}
+ .start-steps .pill{margin-top:22px}
+ .help-panel{flex-direction:column;align-items:stretch;gap:18px;padding:20px;text-align:center;background:linear-gradient(164deg,#142c50,#142642 50%,#332343)}
+ .help-panel::before,.help-panel::after{top:auto;bottom:-300px;left:50%;transform:translateX(-50%)}
+ .help-panel::after{bottom:-225px}
+ .help-choose p{margin-inline:auto;font-size:15px}
+ .help-choose .pill{padding-inline:14px}
 }
 
 /* V14 • hero */
@@ -542,20 +588,27 @@ html:not(.js) .rail-controls { display: none; }
 </article>
 </div>
 <h3 class="gallery-heading">Фотографии результатов</h3><div aria-label="Фотографии результатов без указания имён" class="client-gallery reveal"><figure><img alt="Сравнительные фотографии клиентки со спины" data-backup="client-1.webp" decoding="async" height="1080" loading="lazy" src="./client-1.webp" width="1080"/><figcaption>До / после</figcaption></figure><figure><img alt="Сравнительные фотографии клиентки, включая спортивную форму" data-backup="client-2.webp" decoding="async" height="1280" loading="lazy" src="./client-2.webp" width="1280"/><figcaption>До / после</figcaption></figure></div></section>
+<section class="reviews" id="reviews" aria-labelledby="review-title">
+<h2 id="review-title">Что мне <em>пишут девушки</em></h2>
+<div class="messages">
+<blockquote>Слушай, я сейчас поняла, что на этой неделе была <strong>в зале 3&nbsp;раза!!!</strong> Если бы мне кто сказал такое полгода назад, я бы у виска, наверное, покрутила просто)))) Учитывая, сколько абонементов в зал, на растяжку, онлайн-курсы у меня сгорели впустую или отходив 1–2 раза за год.</blockquote>
+<blockquote>Короче, формула моей дисциплины — это <strong>10&nbsp;000% персональные трени</strong>, потому что я знаю, что ты меня ждешь, что ты рано встала.</blockquote>
+</div>
+</section>
 <section class="formats" id="formats" aria-labelledby="heading-9">
 <h2 class="reveal" id="heading-9">Форматы <em>и цены</em></h2>
 <div class="offers">
 <article class="offer">
 <div class="terms">Персонально онлайн · от 1 месяца</div>
-<h3>Индивидуальная тренировка</h3>
-<p class="reason">Тренируетесь, а вес стоит? На созвоне разберём, что вы уже пробовали и где возникли трудности.</p>
+<h3>Индивидуальное сопровождение</h3>
+<p class="reason">Тренируетесь, а вес стоит? Я лично разбираю ваши отчёты и подсказываю, что изменить в тренировках и питании.</p>
 <ul>
-<li><strong>План под вашу цель.</strong> Подберу упражнения с учётом вашей подготовки и инвентаря дома или в зале.</li>
-<li><strong>Разбор рациона.</strong> Рассчитаю вашу норму белков, жиров и углеводов и подскажу, что изменить в меню.</li>
-<li><strong>Контроль прогресса.</strong> Лично проверяю отчёты о тренировках. Раз в две недели оцениваем, как меняется фигура.</li>
+<li><strong>Как тренироваться.</strong> Подберу упражнения и нагрузку под вашу цель, опыт и доступный инвентарь.</li>
+<li><strong>Что и сколько есть.</strong> Рассчитаю вашу норму белков, жиров и углеводов. Разберём, как набрать её из привычных продуктов.</li>
+<li><strong>Как заметить прогресс.</strong> Раз в две недели вместе смотрим, как меняется фигура, даже если вес остаётся прежним.</li>
 </ul>
 <div class="price">от 17&nbsp;000&nbsp;₽</div>
-<a class="pill" href="https://t.me/afonyushkinaelena?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE.%20%D0%94%D0%B0%D0%B2%D0%B0%D0%B9%D1%82%D0%B5%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D0%BC%20%D0%BC%D0%BE%D1%8E%20%D1%86%D0%B5%D0%BB%D1%8C%20%D0%B8%20%D0%BF%D0%BB%D0%B0%D0%BD%20%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%BA." rel="noreferrer noopener">Хочу личный план<svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+<a class="pill" href="https://t.me/afonyushkinaelena?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BA%D0%B0%D0%BA%20%D0%BC%D1%8B%20%D0%BD%D0%B0%D1%87%D0%BD%D1%91%D0%BC%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%83." rel="noreferrer noopener">Хочу сопровождение<svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
 </article>
 <article class="offer">
 <div class="terms">В группе · старт <time datetime="2027-01-10">10 января 2027</time></div>
@@ -571,6 +624,15 @@ html:not(.js) .rail-controls { display: none; }
 </article>
 </div>
 </section>
+<section class="start-steps" aria-labelledby="steps-title" id="start">
+<h2 id="steps-title">Как мы <em>начнём</em></h2>
+<ol role="list">
+<li><span class="step-number" aria-hidden="true">01</span><h3>Напишите мне</h3><p>Расскажите в Telegram, чего хотите добиться и где удобнее заниматься — дома или в зале.</p></li>
+<li><span class="step-number" aria-hidden="true">02</span><h3>Выберем формат</h3><p>Обсудим ваш опыт и график. Решим, что подойдёт лучше — личное сопровождение или группа.</p></li>
+<li><span class="step-number" aria-hidden="true">03</span><h3>Начнём тренировки</h3><p>Если выберете сопровождение, созвонимся и я составлю план. В группе начнёте с тренировки в записи.</p></li>
+</ol>
+<a class="pill" href="https://t.me/afonyushkinaelena?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D1%81%20%D0%B2%D0%B0%D0%BC%D0%B8.%20%D0%9F%D0%BE%D0%BC%D0%BE%D0%B3%D0%B8%D1%82%D0%B5%20%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%20%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%BA." rel="noreferrer noopener">Начать заниматься со мной<svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</section>
 <section class="faq" aria-labelledby="heading-10">
 <h2 id="heading-10">Частые <em>вопросы</em></h2>
 <div class="faq-list">
@@ -582,7 +644,13 @@ html:not(.js) .rail-controls { display: none; }
 <details><summary>Занятия при ограничениях</summary><p>Если у вас есть травмы или ограничения по здоровью, перед началом занятий проконсультируйтесь с врачом. Затем обсудим его рекомендации и допустимую нагрузку.</p></details>
 <details><summary>Сохранится ли материал после группового проекта?</summary><p>Да, доступ к материалам останется ещё на три месяца. Если решите перейти на индивидуальные занятия, сможете воспользоваться скидкой 10%.</p></details>
 </div>
-<a class="pill" href="https://t.me/afonyushkinaelena?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D1%81%20%D0%B2%D0%B0%D0%BC%D0%B8.%20%D0%9F%D0%BE%D0%BC%D0%BE%D0%B3%D0%B8%D1%82%D0%B5%20%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%20%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%BA." rel="noreferrer noopener">Начать заниматься со мной<svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+
+</section>
+<section class="help-choose" aria-label="Обсуждение плана занятий" id="help">
+<div class="help-panel">
+<p>Расскажи, что ты хочешь — подтянутую попу, рельефный пресс или стройные ноги? Я&nbsp;разработаю план, и мы сделаем это вместе.</p>
+<a class="pill" href="https://t.me/afonyushkinaelena?text=%D0%95%D0%BB%D0%B5%D0%BD%D0%B0%2C%20%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D0%BB%D0%B0%D0%BD%20%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%BA%20%D0%BF%D0%BE%D0%B4%20%D0%BC%D0%BE%D1%8E%20%D1%86%D0%B5%D0%BB%D1%8C." rel="noreferrer noopener">Обсудить план<svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</div>
 </section>
 </main>
 <footer class="footer">
